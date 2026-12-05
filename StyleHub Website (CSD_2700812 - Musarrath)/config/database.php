@@ -9,7 +9,7 @@ $db_host = "127.0.0.1";
 $db_port = 3306;
 $db_name = "stylehub_db";
 $db_user = "root";
-$db_pass = "Msr@Mhd-1044";
+$db_pass = "";
 
 try {
 
